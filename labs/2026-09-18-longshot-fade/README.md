@@ -5,7 +5,7 @@
 **Short answer.** Within a week of the event, no: outcomes priced 5–20¢ on Polymarket win *more* often than their price implies, so selling them loses before costs. The textbook overpricing exists only in the sub-2¢ tail and in longshots priced a month or more out, and there it is worth 0.4–1.7¢ per share: less than a taker's spread, enough for a maker to think about, not enough for a business.
 
 <!-- auto:datawindow -->
-*Data refreshes nightly: as of 2026-12-04 04:33 UTC there are 258,102 markets with observations and 1,092,190 observations. The tables below are recomputed on that data; the prose was written on 2026-09-18 (182,503 markets) and is revised by hand when a headline number changes sign.*
+*Data refreshes nightly: as of 2026-12-05 12:13 UTC there are 259,155 markets with observations and 1,096,661 observations. The tables below are recomputed on that data; the prose was written on 2026-09-18 (182,503 markets) and is revised by hand when a headline number changes sign.*
 <!-- /auto:datawindow -->
 
 ## The question
@@ -53,10 +53,10 @@ Pooling both sides, at the 1-day horizon:
 <!-- auto:table_h1_bands -->
 | Side priced | n | implied | realized | sell gross | sell after fee | sell after fee + 1¢ |
 |---|---|---|---|---|---|---|
-| under 5¢ | 60,981 | 1.37% | 1.57% | -0.20% [-0.30, -0.10] | -0.28% | -1.28% |
-| 5–10¢ | 19,871 | 7.23% | 10.18% | -3.18% [-3.61, -2.71] | -3.54% | -4.56% |
-| 10–20¢ | 33,840 | 15.00% | 18.06% | -3.61% [-4.09, -3.11] | -4.33% | -5.44% |
-| all under 20¢ | 114,692 | 6.41% | 7.93% | -1.63% [-1.78, -1.47] | -1.93% | -2.96% |
+| under 5¢ | 61,148 | 1.37% | 1.59% | -0.22% [-0.32, -0.12] | -0.30% | -1.30% |
+| 5–10¢ | 19,954 | 7.23% | 10.20% | -3.20% [-3.65, -2.74] | -3.56% | -4.58% |
+| 10–20¢ | 34,014 | 15.00% | 18.11% | -3.66% [-4.13, -3.20] | -4.39% | -5.49% |
+| all under 20¢ | 115,116 | 6.41% | 7.97% | -1.66% [-1.81, -1.49] | -1.96% | -2.99% |
 <!-- /auto:table_h1_bands -->
 Returns are per dollar of capital for buying the complement and holding to resolution; brackets are 95% bootstrap intervals resampled by market. At 7 days the picture is the same with wider intervals: under 5¢ +0.44% gross [+0.29, +0.58], 5–10¢ −0.42% [−1.12, +0.32], 10–20¢ −1.37% [−2.28, −0.46]. A taker selling longshots in the week before an event loses money in every band once fees and a 1¢ spread are paid.
 
@@ -67,13 +67,13 @@ Returns are per dollar of capital for buying the complement and holding to resol
 <!-- auto:table_horizons -->
 | Days before event | under 5¢: gross / net | 5–10¢: gross / net | 10–20¢: gross / net |
 |---|---|---|---|
-| 1 | -0.20% / -1.28% (n=60,981) | -3.18% / -4.56% (n=19,871) | -3.61% / -5.44% (n=33,840) |
-| 2 | -0.10% / -1.18% (n=49,911) | -2.79% / -4.18% (n=17,445) | -3.68% / -5.52% (n=29,870) |
-| 3 | -0.06% / -1.15% (n=43,230) | -2.58% / -3.98% (n=16,138) | -3.03% / -4.89% (n=27,708) |
-| 5 | +0.08% / -1.02% (n=34,659) | -2.00% / -3.41% (n=14,808) | -2.60% / -4.48% (n=24,344) |
-| 7 | +0.36% / -0.72% (n=21,512) | -1.22% / -2.62% (n=8,178) | -1.78% / -3.62% (n=13,252) |
-| 14 | +0.55% / -0.53% (n=16,434) | +0.26% / -1.15% (n=4,465) | -1.11% / -2.93% (n=5,130) |
-| 30 | +0.56% / -0.52% (n=10,735) | +1.12% / -0.30% (n=3,007) | +0.51% / -1.31% (n=3,844) |
+| 1 | -0.22% / -1.30% (n=61,148) | -3.20% / -4.58% (n=19,954) | -3.66% / -5.49% (n=34,014) |
+| 2 | -0.12% / -1.21% (n=50,074) | -2.83% / -4.22% (n=17,523) | -3.74% / -5.58% (n=30,042) |
+| 3 | -0.08% / -1.17% (n=43,366) | -2.62% / -4.02% (n=16,201) | -3.09% / -4.94% (n=27,871) |
+| 5 | +0.08% / -1.02% (n=34,763) | -2.02% / -3.44% (n=14,857) | -2.65% / -4.53% (n=24,475) |
+| 7 | +0.36% / -0.72% (n=21,597) | -1.27% / -2.66% (n=8,209) | -1.80% / -3.64% (n=13,325) |
+| 14 | +0.54% / -0.54% (n=16,495) | +0.25% / -1.15% (n=4,488) | -1.19% / -3.01% (n=5,193) |
+| 30 | +0.55% / -0.53% (n=10,782) | +1.05% / -0.37% (n=3,022) | +0.38% / -1.44% (n=3,901) |
 <!-- /auto:table_horizons -->
 
 The further from the event, the more the textbook holds. Selling sub-5¢ longshots grosses +0.07% at 1 day, +0.44% at 7 days, +0.59% at 14 days and +0.69% at 30 days. Thirty days out the 5–10¢ band is priced at 7.07% and wins 5.09% (gross +2.13% [+1.14, +3.12]); the 10–20¢ band is priced at 14.08% and wins 11.81% (gross +2.65% [+1.17, +4.06]). After the taker fee and a 1¢ haircut those become +0.70% [−0.23, +1.66] and +0.79% [−0.61, +2.22] per position, with the capital locked for a month. The breakeven haircut is 0.6¢ per share under 5¢ and 1.7¢ in the 5–20¢ bands, so the edge survives a maker's costs and roughly one tick of a taker's.
@@ -89,17 +89,17 @@ At the 1-day horizon:
 <!-- auto:table_h1_cuts -->
 | Cut | implied | realized | sell gross |
 |---|---|---|---|
-| sports (n = 54,412) | 9.26% | 12.36% | -3.41% [-3.71, -3.13] |
-| politics and macro (n = 7,450) | 4.64% | 5.62% | -1.04% [-1.56, -0.52] |
-| crypto (n = 21,183) | 3.29% | 3.70% | -0.42% [-0.67, -0.17] |
-| culture (n = 4,905) | 2.78% | 2.30% | +0.49% [+0.06, +0.89] |
-| other (n = 26,742) | 4.22% | 3.94% | +0.29% [+0.05, +0.52] |
-| lowest volume tercile | 6.87% | 7.50% | -0.69% [-0.97, -0.41] |
-| highest volume tercile | 5.76% | 7.88% | -2.26% [-2.52, -2.01] |
-| market lifetime over 60 days | 2.61% | 2.11% | +0.52% [+0.29, +0.77] |
-| market lifetime 3–14 days | 7.15% | 9.15% | -2.15% [-2.38, -1.93] |
-| binary market | 7.35% | 10.35% | -3.23% [-3.50, -2.95] |
-| negative-risk group member | 5.65% | 5.98% | -0.35% [-0.54, -0.17] |
+| sports (n = 54,592) | 9.27% | 12.39% | -3.44% [-3.73, -3.15] |
+| politics and macro (n = 7,539) | 4.70% | 5.74% | -1.10% [-1.61, -0.58] |
+| crypto (n = 21,222) | 3.29% | 3.77% | -0.49% [-0.74, -0.23] |
+| culture (n = 4,923) | 2.78% | 2.30% | +0.50% [+0.08, +0.90] |
+| other (n = 26,840) | 4.23% | 3.95% | +0.29% [+0.05, +0.53] |
+| lowest volume tercile | 6.87% | 7.53% | -0.70% [-0.97, -0.42] |
+| highest volume tercile | 5.76% | 7.94% | -2.31% [-2.59, -2.04] |
+| market lifetime over 60 days | 2.66% | 2.22% | +0.45% [+0.20, +0.69] |
+| market lifetime 3–14 days | 7.16% | 9.18% | -2.19% [-2.41, -1.95] |
+| binary market | 7.36% | 10.40% | -3.28% [-3.56, -3.03] |
+| negative-risk group member | 5.65% | 6.00% | -0.37% [-0.56, -0.17] |
 <!-- /auto:table_h1_cuts -->
 The pattern is consistent: overpriced longshots are a thin-market, long-horizon phenomenon. Liquid sports markets run the other way, and so do politics and crypto at short horizons. Removing the 15,799 markets whose event time had to be taken from `closedTime` (the cut most exposed to look-ahead) leaves the sub-5¢ result unchanged: +0.12% gross at 1 day, +0.64% at 7 days.
 
