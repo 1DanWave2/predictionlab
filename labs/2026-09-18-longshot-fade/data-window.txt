@@ -1,6 +1,6 @@
-markets with observations: 260394
-event time range: 2025-01-06 17:16:04 .. 2026-12-06 11:34:53
-event time source: {'closed_time': 21261, 'end_date': 90921, 'game_start': 206572, 'deadline_in_question': 1457}
-observations by horizon: {1: 260394, 2: 230395, 3: 212883, 5: 182090, 7: 134880, 14: 55192, 30: 26034}
+markets with observations: 261560
+event time range: 2025-01-06 17:16:04 .. 2026-12-07 13:03:42
+event time source: {'closed_time': 21351, 'end_date': 91033, 'game_start': 207817, 'deadline_in_question': 1461}
+observations by horizon: {1: 261560, 2: 231501, 3: 213988, 5: 183013, 7: 135530, 14: 55285, 30: 26094}
 filters: closed markets, volume >= $5k, clean 0/1 resolution, >=2 daily points, lifetime >= 1.5d
-built: 2026-12-06 12:09 UTC
+built: 2026-12-07 13:48 UTC
